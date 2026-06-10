@@ -170,10 +170,10 @@ export default function HomePage() {
               </div>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-              {collections.map((col) => (
+              {collections.map((col, i) => (
                 <Link key={col.name} href={col.href} className="group flex flex-col bg-white rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow border" style={{ borderColor: 'oklch(0.88 0.025 75)' }}>
                   <div className="relative aspect-[3/4] overflow-hidden">
-                    <Image src={col.image} alt={col.name.replace('\n', ' ')} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <Image src={col.image} alt={col.name.replace('\n', ' ')} fill sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 17vw" loading={i < 2 ? 'eager' : 'lazy'} className="object-cover group-hover:scale-105 transition-transform duration-500" />
                   </div>
                   <div className="p-3 text-center border-t" style={{ borderColor: 'oklch(0.88 0.025 75)' }}>
                     <div className="font-heading font-bold text-xs tracking-wider whitespace-pre-line leading-tight" style={{ color: 'oklch(0.33 0.11 14)' }}>{col.name}</div>
