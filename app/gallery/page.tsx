@@ -4,17 +4,17 @@ import { Footer } from '@/components/footer'
 
 const galleryItems = [
   { src: '/images/silk-fabrics.png', alt: 'Authentic Silk Collections', label: 'Silk Collections' },
-  { src: '/images/store-interior.png', alt: 'Spacious AC Showroom interior', label: 'Our Showroom' },
+  { src: '/images/AC.png', alt: 'Spacious AC Showroom interior', label: 'Our Showroom' },
   { src: '/images/collection-wedding.png', alt: 'Bridal wedding saree collection', label: 'Wedding Collection' },
   { src: '/images/collection-sarees.png', alt: 'Beautiful sarees collection', label: 'Sarees Collection' },
   { src: '/images/family-shopping.png', alt: 'Happy family shopping at Prabhath Silks', label: 'Happy Families' },
   { src: '/images/collection-ethnic.png', alt: 'Ethnic wear collection', label: 'Ethnic Wear' },
-  { src: '/images/store-exterior.png', alt: 'Prabhath Silks store exterior', label: 'Our Store' },
   { src: '/images/collection-womens.png', alt: "Women's wear collection", label: "Women's Wear" },
   { src: '/images/occasion-sarees.png', alt: 'Festive occasion sarees', label: 'Festive Collections' },
-  { src: '/images/collection-mens.png', alt: "Men's wear collection", label: "Men's Wear" },
+  { src: '/images/occasion.png', alt: 'Festive occasion sarees', label: 'Festive Collections' },
   { src: '/images/collection-kids.png', alt: 'Kids wear collection', label: 'Kids Wear' },
-  { src: '/images/store-vintage.png', alt: 'Prabhath Silks through the years', label: 'Our History' },
+  { src: '/images/1975.png', alt: 'Prabhath Silks through the years', label: 'Our History' },
+  { src: '/images/1985.png', alt: 'Prabhath Silks through the years', label: 'Our History' },
 ]
 
 export default function GalleryPage() {

@@ -9,9 +9,9 @@ const timelineItems = [
     year: '1975',
     title: 'The Beginning',
     desc: 'Prabhath Silks was established in Moodbidri with a vision to bring quality and authenticity to every family.',
-    image: '/images/store-vintage.png',
+    image: '/images/1975.png',
     icon: (
-      <svg viewBox="0 0 32 32" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
         <rect x="4" y="8" width="24" height="18" rx="2"/>
         <path d="M10 8V6a1 1 0 011-1h10a1 1 0 011 1v2"/>
       </svg>
@@ -21,9 +21,9 @@ const timelineItems = [
     year: '1985',
     title: 'Growing Together',
     desc: 'Expanded our collections and earned the trust of thousands of families across the region.',
-    image: '/images/family-shopping.png',
+    image: '/images/1985.png',
     icon: (
-      <svg viewBox="0 0 32 32" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="1.5">
         <circle cx="11" cy="11" r="4"/>
         <circle cx="21" cy="11" r="4"/>
         <path d="M3 26 C3 19 19 19 19 26"/>
@@ -35,9 +35,9 @@ const timelineItems = [
     year: '2000',
     title: 'A Trusted Name',
     desc: 'Became a preferred destination for weddings, festivals and every special occasion.',
-    image: '/images/store-interior.png',
+    image: '/images/2000.png',
     icon: (
-      <svg viewBox="0 0 32 32" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
         <circle cx="16" cy="11" r="5"/>
         <path d="M5 28 C5 20 27 20 27 28"/>
         <path d="M14 28 C14 20 27 20 27 28" className="opacity-0"/>
@@ -48,9 +48,9 @@ const timelineItems = [
     year: '2015',
     title: 'Modern & Better',
     desc: 'Upgraded to a modern showroom experience while staying true to our roots.',
-    image: '/images/store-exterior.png',
+    image: '/images/2015.png',
     icon: (
-      <svg viewBox="0 0 32 32" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
         <rect x="3" y="12" width="26" height="16" rx="2"/>
         <path d="M8 12V9a8 8 0 0116 0v3"/>
       </svg>
@@ -60,23 +60,23 @@ const timelineItems = [
     year: '2025',
     title: 'Celebrating 50 Years',
     desc: 'Half a century of love, trust and timeless fashion. Thank you for being part of our journey.',
-    image: '/images/silk-fabrics.png',
+    image: '/images/50yrs.png',
     isLast: true,
     icon: (
-      <svg viewBox="0 0 32 32" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <svg viewBox="0 0 32 32" className="size-7" fill="none" stroke="currentColor" strokeWidth="2.5">
         <circle cx="16" cy="16" r="13"/>
-        <text x="16" y="21" textAnchor="middle" fill="currentColor" fontSize="10" fontFamily="serif" fontWeight="bold" stroke="none">50</text>
+        <text x="16" y="21" textAnchor="middle" fill="currentColor" fontSize="13" fontFamily="serif" fontWeight="bold" stroke="none">50</text>
       </svg>
     ),
   },
 ]
 
 const memories = [
-  { src: '/images/store-vintage.png', alt: 'Old Prabhath Silks store front from 1975' },
-  { src: '/images/store-interior.png', alt: 'Spacious silk showroom interior' },
-  { src: '/images/family-shopping.png', alt: 'Generations of happy families shopping' },
+  { src: '/images/1975.png', alt: 'Old Prabhath Silks store front from 1975' },
+  { src: '/images/1985.png', alt: 'Spacious silk showroom interior' },
+  { src: '/images/families.png', alt: 'Generations of happy families shopping' },
   { src: '/images/silk-fabrics.png', alt: 'Rich silk fabric collections' },
-  { src: '/images/occasion-sarees.png', alt: 'Festival occasion sarees display' },
+  { src: '/images/occasion.png', alt: 'Festival occasion sarees display' },
 ]
 
 const achievementStats = [
@@ -92,6 +92,7 @@ const achievementStats = [
     value: '50+',
     label: 'YEARS',
     sub: 'Of Excellence',
+    images:"/images/50.png",
   },
   {
     icon: (
@@ -105,6 +106,7 @@ const achievementStats = [
     value: '10,000+',
     label: 'HAPPY FAMILIES',
     sub: 'Trusted by Generations',
+    images:'/images/fam.png',
   },
   {
     icon: (
@@ -115,6 +117,7 @@ const achievementStats = [
     value: '100%',
     label: 'QUALITY ASSURED',
     sub: 'Authentic Silks & Fabrics',
+    images:'/images/diamond.png',
   },
   {
     icon: (
@@ -126,6 +129,7 @@ const achievementStats = [
     value: 'FAMILY',
     label: 'OWNED & OPERATED',
     sub: 'Personal Touch in Every Service',
+    images:'/images/fam1.png',
   },
 ]
 
@@ -136,35 +140,88 @@ export default function FiftyYearsJourneyPage() {
       <main className="flex-1">
 
         {/* Hero Banner */}
-        <section className="relative min-h-[340px] overflow-hidden" style={{ backgroundColor: 'oklch(0.22 0.08 14)' }}>
-          <div className="absolute right-0 top-0 h-full w-1/2 opacity-40">
-            <Image src="/images/store-exterior.png" alt="" fill className="object-cover object-left" aria-hidden="true" />
-            <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, oklch(0.22 0.08 14) 0%, transparent 100%)' }}></div>
-          </div>
-          <div className="relative z-10 max-w-7xl mx-auto px-6 py-16 flex flex-col justify-center min-h-[340px]">
-            <p className="font-heading text-sm tracking-[0.3em] uppercase mb-2" style={{ color: 'oklch(0.72 0.12 65)' }}>— OUR —</p>
-            <h1 className="font-heading leading-none">
-              <span className="block font-bold text-6xl md:text-7xl" style={{ color: 'oklch(0.72 0.12 65)' }}>50 YEARS</span>
-              <span className="block font-medium italic text-4xl md:text-5xl mt-1" style={{ color: 'oklch(0.98 0.015 75)' }}>Journey</span>
-            </h1>
-            <div className="h-px w-24 my-4" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
-            <p className="text-sm tracking-widest uppercase" style={{ color: 'oklch(0.72 0.12 65)' }}>
-              OF TRUST, TRADITION &amp; TIMELESS ELEGANCE
-            </p>
-          </div>
+        <section
+  className="relative overflow-hidden min-h-[600px] flex items-center"
+  style={{ backgroundColor: 'oklch(0.22 0.08 14)' }}
+>
+  {/* Background Image */}
+  <Image
+    src="/images/aboutus.png"
+    alt="Prabhath Silks Heritage"
+    fill
+    priority
+    className="object-cover object-center opacity-80"
+  />
 
-          {/* 50 Years badge */}
-          <div className="absolute right-16 top-1/2 -translate-y-1/2 hidden md:flex flex-col items-center justify-center size-40 rounded-full border-4" style={{ borderColor: 'oklch(0.72 0.12 65)' }}>
-            <div className="font-heading font-bold text-4xl leading-none" style={{ color: 'oklch(0.72 0.12 65)' }}>50</div>
-            <div className="font-heading font-bold text-sm tracking-wider" style={{ color: 'oklch(0.72 0.12 65)' }}>YEARS</div>
-            <div className="text-xs tracking-widest mt-1" style={{ color: 'oklch(0.85 0.03 75)' }}>SINCE 1975</div>
-          </div>
+  {/* Dark overlay gradient */}
+  <div
+    className="absolute inset-0"
+    style={{
+      background:
+        'linear-gradient(to right, oklch(0.22 0.08 14) 20%, transparent 100%)',
+    }}
+  />
+  <div className="absolute left-1/2 top-[80%] -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block">
+    <Image
+      src="/images/50bg.png"
+      alt="Center Visual"
+      width={350}
+      height={350}
+      className="object-contain"
+    />
+  </div>
+
+  {/* Content Overlay */}
+  <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-14">
+    <div className="max-w-2xl">
+
+      <p
+        className="text-2xl tracking-[0.3em] font-semibold uppercase mb-3"
+        style={{ color: 'oklch(0.72 0.12 65)' }}
+      >
+        — OUR —
+      </p>
+
+      <h1 className="font-heading mb-4 leading-tight">
+        <span
+          className="block font-bold text-5xl md:text-7xl"
+          style={{ color: 'oklch(0.72 0.12 65)' }}
+        >
+          50 YEARS
+        </span>
+
+        <span
+          className="block font-medium italic text-3xl md:text-5xl mt-2"
+          style={{ color: 'oklch(0.98 0.015 75)' }}
+        >
+          Journey
+        </span>
+      </h1>
+
+      <div
+        className="h-px w-24 my-5"
+        style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}
+      />
+
+      <p
+        className="text-sm tracking-widest uppercase"
+        style={{ color: 'oklch(0.72 0.12 65)' }}
+      >
+        OF TRUST, TRADITION & TIMELESS ELEGANCE
+      </p>
+      <div className="flex items-center gap-2 mt-3">
+                <div className="h-px w-16" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
+                <span style={{ color: 'oklch(0.72 0.12 65)' }}>✦</span>
+                <div className="h-px w-16" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
+              </div>
+    </div>
+  </div>
         </section>
 
         {/* Intro text */}
-        <section className="py-12 bg-white">
+        <section className="py-10 bg-white">
           <div className="max-w-3xl mx-auto px-4 text-center">
-            <p className="font-heading text-lg md:text-xl font-medium leading-relaxed" style={{ color: 'oklch(0.33 0.11 14)' }}>
+            <p className="font-heading text-lg md:text-xl font-medium leading-relaxed" style={{ color: 'black' }}>
               For five decades, Prabhath Silks has been more than a store –
             </p>
             <p className="font-heading text-lg md:text-xl font-medium leading-relaxed mt-1" style={{ color: 'oklch(0.33 0.11 14)' }}>
@@ -179,7 +236,7 @@ export default function FiftyYearsJourneyPage() {
         </section>
 
         {/* Timeline */}
-        <section className="py-14" style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}>
+        <section className="py-6" style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}>
           <div className="max-w-7xl mx-auto px-4">
             {/* Timeline images */}
             <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mb-0">
@@ -187,12 +244,8 @@ export default function FiftyYearsJourneyPage() {
                 <div key={item.year} className="relative rounded overflow-hidden" style={{ aspectRatio: '4/3' }}>
                   <Image src={item.image} alt={`Prabhath Silks ${item.year} - ${item.title}`} fill className="object-cover" />
                   {item.isLast && (
-                    <div className="absolute inset-0 flex items-center justify-center" style={{ backgroundColor: 'oklch(0.33 0.11 14 / 0.85)' }}>
-                      <div className="text-center">
-                        <div className="font-heading font-bold text-3xl" style={{ color: 'oklch(0.72 0.12 65)' }}>50</div>
-                        <div className="font-heading font-bold text-xs tracking-wider" style={{ color: 'oklch(0.72 0.12 65)' }}>YEARS</div>
-                        <div className="text-xs mt-1" style={{ color: 'oklch(0.98 0.015 75)' }}>Since 1975</div>
-                      </div>
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      
                     </div>
                   )}
                 </div>
@@ -215,9 +268,9 @@ export default function FiftyYearsJourneyPage() {
             <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mt-4">
               {timelineItems.map((item) => (
                 <div key={item.year} className="text-center">
-                  <div className="font-heading font-bold text-2xl" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.year}</div>
-                  <div className="font-bold text-xs tracking-wide mt-1" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.title}</div>
-                  <p className="text-xs mt-2 leading-relaxed" style={{ color: 'oklch(0.55 0.04 14)' }}>{item.desc}</p>
+                  <div className="font-heading font-bold text-3xl" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.year}</div>
+                  <div className="font-bold text-xl tracking-wide mt-1" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.title}</div>
+                  <p className="text-l mt-2 leading-relaxed" style={{ color: 'oklch(0.55 0.04 14)' }}>{item.desc}</p>
                 </div>
               ))}
             </div>
@@ -248,24 +301,33 @@ export default function FiftyYearsJourneyPage() {
               ))}
             </div>
             <div className="text-center mt-8">
-              <button className="px-6 py-2.5 rounded text-sm font-semibold border-2 transition-colors flex items-center gap-2 mx-auto" style={{ borderColor: 'oklch(0.33 0.11 14)', color: 'oklch(0.33 0.11 14)' }}>
+              <Link 
+              href="/gallery"
+              className="w-fit px-6 py-2.5 rounded text-sm font-semibold border-2 transition-colors flex items-center gap-2 mx-auto" style={{ borderColor: 'oklch(0.33 0.11 14)', color: 'oklch(0.33 0.11 14)' }}>
                 VIEW MORE MEMORIES <ArrowRight className="size-4" />
-              </button>
+              </Link>
             </div>
           </div>
         </section>
 
         {/* Achievement Stats */}
-        <section className="py-12" style={{ backgroundColor: 'oklch(0.33 0.11 14)' }}>
-          <div className="max-w-7xl mx-auto px-6">
+        <section className="py-3" style={{ backgroundColor: "white" }}>
+          <div className="max-w-7xl mx-auto rounded-2xl px-6 py-10" style={{ backgroundColor: 'oklch(0.21 0.11 12)' }}>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
               {achievementStats.map((stat, i) => (
-                <div key={i} className="flex items-center gap-4">
-                  <div style={{ color: 'oklch(0.72 0.12 65)' }}>{stat.icon}</div>
+                <div key={i} className="flex items-center gap-4 ">
+                  <div style={{ color: 'oklch(0.72 0.12 65)' }}>
+                      <Image
+                      alt={stat.label}
+                        src={stat.images}
+                        width={90}
+                        height={90}
+                      />
+                    </div>
                   <div>
-                    <div className="font-heading font-bold text-xl leading-tight" style={{ color: 'oklch(0.72 0.12 65)' }}>{stat.value}</div>
-                    <div className="font-bold text-xs tracking-wide" style={{ color: 'oklch(0.98 0.015 75)' }}>{stat.label}</div>
-                    <div className="text-xs mt-0.5" style={{ color: 'oklch(0.75 0.03 75)' }}>{stat.sub}</div>
+                    <div className="font-heading font-bold text-2xl leading-tight" style={{ color: 'oklch(0.72 0.12 65)' }}>{stat.value}</div>
+                    <div className="font-bold text-l tracking-wide" style={{ color: 'oklch(0.98 0.015 75)' }}>{stat.label}</div>
+                    <div className="text-m mt-0.5" style={{ color: 'oklch(0.75 0.03 75)' }}>{stat.sub}</div>
                   </div>
                 </div>
               ))}
@@ -274,23 +336,51 @@ export default function FiftyYearsJourneyPage() {
         </section>
 
         {/* CTA Banner */}
-        <section className="relative py-14 overflow-hidden" style={{ backgroundColor: 'oklch(0.96 0.03 70)' }}>
-          <div className="max-w-7xl mx-auto px-4">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-              <div className="relative rounded-lg overflow-hidden aspect-video">
-                <Image src="/images/family-shopping.png" alt="Generations of happy families at Prabhath Silks" fill className="object-cover" />
-              </div>
-              <div>
-                <p className="font-heading text-4xl md:text-5xl font-medium leading-snug text-balance mb-6" style={{ color: 'oklch(0.18 0.05 14)' }}>
-                  &ldquo;From grand weddings to joyful festivals, we bring you outfits that turn moments into cherished memories.&rdquo;
-                </p>
-                <Link href="/collections" className="inline-flex items-center gap-2 px-6 py-3 rounded text-sm font-bold transition-colors" style={{ backgroundColor: 'oklch(0.33 0.11 14)', color: 'oklch(0.98 0.015 75)' }}>
-                  EXPLORE OUR COLLECTIONS <ArrowRight className="size-4" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+       <section
+  className="relative py-14 h-[500px] overflow-hidden"
+  style={{ backgroundColor: 'oklch(0.96 0.03 70)' }}
+>
+  {/* Background Image */}
+  
+  <Image
+    src="/images/50info.png"
+    alt="Generations of happy families at Prabhath Silks"
+    fill
+    className="object-cover"
+  />
+
+  {/* Optional overlay for readability */}
+  <div className="absolute" />
+
+  {/* Content Layer */}
+  <div className="absolute inset-0 flex items-center">
+    <div className="max-w-7xl mx-auto w-full px-4 flex justify-end">
+
+      {/* Right aligned text box */}
+      <div className="max-w-2xl text-right">
+
+        <p
+          className="font-heading text-3xl md:text-3xl font-medium leading-snug mb-6"
+          style={{ color: 'oklch(0.33 0.11 14)' }}
+        >
+          “From grand weddings to joyful festivals, we bring you outfits that turn moments into cherished memories.”
+        </p>
+
+        <Link
+          href="/collections"
+          className="inline-flex items-center gap-2 px-6 py-3 rounded text-sm font-bold transition-colors"
+          style={{
+            backgroundColor: 'oklch(0.33 0.11 14)',
+            color: 'oklch(0.98 0.015 75)'
+          }}
+        >
+          EXPLORE OUR COLLECTIONS <ArrowRight className="size-4" />
+        </Link>
+
+      </div>
+    </div>
+  </div>
+</section>
 
       </main>
       <Footer />

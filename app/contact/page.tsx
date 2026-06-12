@@ -74,25 +74,64 @@ export default function ContactPage() {
       <main className="flex-1">
 
         {/* Hero */}
-        <section className="relative overflow-hidden min-h-[320px]" style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}>
-          <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 min-h-[320px]">
-            <div className="flex flex-col justify-center px-6 lg:px-14 py-16 z-10">
-              <h1 className="font-heading font-bold text-5xl md:text-6xl uppercase mb-2" style={{ color: 'oklch(0.33 0.11 14)' }}>
-                CONTACT US
-              </h1>
-              <p className="font-heading italic text-2xl mb-4" style={{ color: 'oklch(0.72 0.12 65)' }}>
-                We are here to help you
-              </p>
-              <div className="h-px w-16 mb-5" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
-              <p className="text-sm leading-relaxed max-w-sm" style={{ color: 'oklch(0.45 0.05 14)' }}>
-                Have a question or need assistance? Our team is always happy to help you find the perfect outfit.
-              </p>
-            </div>
-            <div className="relative hidden lg:block">
-              <Image src="/images/store-exterior.png" alt="Prabhath Silks showroom exterior" fill className="object-cover" />
-            </div>
-          </div>
-        </section>
+       <section
+  className="relative overflow-hidden min-h-[600px] flex items-center"
+  style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}
+>
+  {/* Background Image */}
+  <Image
+    src="/images/aboutus.png"
+    alt="Prabhath Silks Showroom"
+    fill
+    priority
+    className="object-cover object-center"
+  />
+
+  {/* Content Overlay */}
+  <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-14">
+    <div className="max-w-xl">
+
+      <p
+        className="text-l tracking-[0.3em] font-semibold uppercase mb-3"
+        style={{ color: 'oklch(0.72 0.12 65)' }}
+      >
+        CONTACT US
+      </p>
+
+      <h1
+        className="font-heading text-4xl md:text-5xl font-bold mb-4"
+        style={{ color: 'oklch(0.33 0.11 14)' }}
+      >
+        We are here to help you
+      </h1>
+
+      <p
+        className="text-l leading-relaxed mb-3"
+        style={{ color: 'oklch(0.45 0.05 14)' }}
+      >
+        Have a question or need assistance? Our team is always happy to help you
+        find the perfect outfit.
+      </p>
+
+      <p
+        className="text-l leading-relaxed mb-6"
+        style={{ color: 'oklch(0.45 0.05 14)' }}
+      >
+        Visit our showroom or reach out to us directly for personalized support
+        and styling guidance.
+      </p>
+
+      <a
+        href="https://wa.me/919845366475"
+        className="inline-flex items-center gap-2 px-5 py-2.5 rounded text-sm font-semibold text-white"
+        style={{ backgroundColor: 'oklch(0.33 0.11 14)' }}
+      >
+        GET PERSONAL ASSISTANCE
+      </a>
+
+    </div>
+  </div>
+</section>
 
         {/* Contact Cards */}
         <section className="py-12 bg-white">
@@ -103,12 +142,12 @@ export default function ContactPage() {
                   <div className="size-14 rounded-full flex items-center justify-center mb-3" style={{ backgroundColor: 'oklch(0.33 0.11 14)', color: 'oklch(0.98 0.015 75)' }}>
                     {card.icon}
                   </div>
-                  <p className="font-heading font-bold text-xs tracking-wider mb-2" style={{ color: 'oklch(0.33 0.11 14)' }}>{card.label}</p>
+                  <p className="font-heading font-bold text-xl tracking-wider mb-2" style={{ color: 'oklch(0.33 0.11 14)' }}>{card.label}</p>
                   {card.lines.map((line, i) =>
                     card.href && i === 0 ? (
-                      <a key={i} href={card.href} className="text-xs leading-relaxed hover:underline" style={{ color: 'oklch(0.45 0.05 14)' }}>{line}</a>
+                      <a key={i} href={card.href} className="text-l leading-relaxed hover:underline" style={{ color: 'oklch(0.45 0.05 14)' }}>{line}</a>
                     ) : (
-                      <p key={i} className="text-xs leading-relaxed" style={{ color: 'oklch(0.55 0.04 14)' }}>{line}</p>
+                      <p key={i} className="text-m leading-relaxed" style={{ color: 'oklch(0.55 0.04 14)' }}>{line}</p>
                     )
                   )}
                 </div>
@@ -228,18 +267,18 @@ export default function ContactPage() {
                 </h2>
                 <div className="h-px w-16 mb-6" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
                 <div className="relative rounded-lg overflow-hidden mb-5" style={{ aspectRatio: '16/10' }}>
-                  <Image src="/images/store-interior.png" alt="Prabhath Silks spacious showroom interior" fill className="object-cover" />
+                  <Image src="/images/AC.png" alt="Prabhath Silks spacious showroom interior" fill className="object-cover" />
                 </div>
                 <div className="grid grid-cols-3 gap-3">
                   {[
-                    { icon: <Thermometer className="size-5" />, label: 'Centralised', sub: 'AC Showroom' },
-                    { icon: <Car className="size-5" />, label: 'Ample', sub: 'Car Parking' },
-                    { icon: <Users className="size-5" />, label: 'Spacious &', sub: 'Family Friendly' },
+                    { icon: <Thermometer className="size-10" />, label: 'Centralised', sub: 'AC Showroom' },
+                    { icon: <Car className="size-10" />, label: 'Ample', sub: 'Car Parking' },
+                    { icon: <Users className="size-10" />, label: 'Spacious &', sub: 'Family Friendly' },
                   ].map((f) => (
                     <div key={f.label} className="flex flex-col items-center text-center gap-1 p-3 rounded border" style={{ borderColor: 'oklch(0.88 0.025 75)', backgroundColor: 'white' }}>
                       <div style={{ color: 'oklch(0.72 0.12 65)' }}>{f.icon}</div>
-                      <p className="font-semibold text-xs" style={{ color: 'oklch(0.33 0.11 14)' }}>{f.label}</p>
-                      <p className="text-xs" style={{ color: 'oklch(0.55 0.04 14)' }}>{f.sub}</p>
+                      <p className="font-semibold text-xl" style={{ color: 'oklch(0.33 0.11 14)' }}>{f.label}</p>
+                      <p className="text-l" style={{ color: 'oklch(0.55 0.04 14)' }}>{f.sub}</p>
                     </div>
                   ))}
                 </div>
@@ -297,8 +336,8 @@ export default function ContactPage() {
                 <div key={i} className="flex items-center gap-3">
                   <div className="shrink-0" style={{ color: 'oklch(0.72 0.12 65)' }}>{f.icon}</div>
                   <div>
-                    <p className="text-xs font-bold" style={{ color: 'oklch(0.98 0.015 75)' }}>{f.label}</p>
-                    <p className="text-xs" style={{ color: 'oklch(0.72 0.12 65)' }}>{f.sub}</p>
+                    <p className="text-l font-bold" style={{ color: 'oklch(0.98 0.015 75)' }}>{f.label}</p>
+                    <p className="text-m" style={{ color: 'oklch(0.72 0.12 65)' }}>{f.sub}</p>
                   </div>
                 </div>
               ))}

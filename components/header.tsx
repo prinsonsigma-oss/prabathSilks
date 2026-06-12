@@ -1,4 +1,5 @@
 'use client'
+import Image from 'next/image'
 
 import Link from 'next/link'
 import { useState } from 'react'
@@ -10,8 +11,8 @@ const navLinks = [
   { name: 'ABOUT US', href: '/about' },
   { name: 'COLLECTIONS', href: '/collections' },
   { name: '50 YEARS JOURNEY', href: '/50-years-journey' },
-  { name: 'GALLERY', href: '/gallery' },
-  { name: 'TESTIMONIALS', href: '/testimonials' },
+  // { name: 'GALLERY', href: '/gallery' },
+  // { name: 'TESTIMONIALS', href: '/testimonials' },
   { name: 'CONTACT US', href: '/contact' },
 ]
 
@@ -58,40 +59,31 @@ export function Header() {
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-6">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 shrink-0">
-            <div className="size-14 rounded-full bg-maroon flex items-center justify-center">
-              <svg viewBox="0 0 60 60" className="size-12" fill="none">
-                <circle cx="30" cy="30" r="28" fill="oklch(0.33 0.11 14)" />
-                <text x="30" y="26" textAnchor="middle" fill="oklch(0.72 0.12 65)" fontSize="8" fontFamily="serif" fontWeight="bold">PRABHATH</text>
-                <path d="M20 30 Q30 20 40 30 Q30 40 20 30" fill="oklch(0.72 0.12 65)" opacity="0.8" />
-                <text x="30" y="42" textAnchor="middle" fill="oklch(0.98 0.015 75)" fontSize="5" fontFamily="serif">SILKS</text>
-              </svg>
-            </div>
-            <div>
-              <div className="font-heading font-bold text-[oklch(0.33_0.11_14)] text-xl leading-tight tracking-wide">
-                PRABHATH SILKS
-              </div>
-              <div className="text-[oklch(0.33_0.11_14)] text-xs tracking-widest font-medium">MOODBIDRI</div>
-              <div className="flex items-center gap-1 mt-0.5">
-                <div className="h-px flex-1 bg-[oklch(0.72_0.12_65)]"></div>
-                <span className="text-[oklch(0.72_0.12_65)] text-[10px] tracking-wider">SINCE 1975</span>
-                <div className="h-px flex-1 bg-[oklch(0.72_0.12_65)]"></div>
-              </div>
-            </div>
+
+            <Image
+              src="/images/logo.png"
+              alt="logo"
+              width={120}
+              height={120}
+              className="object-contain"
+            />
+
+
           </Link>
 
           {/* Desktop nav */}
           {/* Desktop nav */}
-            <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  className="px-2 py-1.5 text-xs font-semibold text-[oklch(0.18_0.05_14)] hover:text-[oklch(0.33_0.11_14)] tracking-wide transition-colors border-b-2 border-transparent hover:border-[oklch(0.33_0.11_14)]"
-                >
-                  {link.name}
-                </Link>
-              ))}
-            </nav>
+          <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+            {navLinks.map((link) => (
+              <Link
+                key={link.name}
+                href={link.href}
+                className="px-2 py-1.5 text-xs font-semibold text-[oklch(0.18_0.05_14)] hover:text-[oklch(0.33_0.11_14)] tracking-wide transition-colors border-b-2 border-transparent hover:border-[oklch(0.33_0.11_14)]"
+              >
+                {link.name}
+              </Link>
+            ))}
+          </nav>
 
           {/* WhatsApp CTA */}
           <a
@@ -117,27 +109,27 @@ export function Header() {
       {mobileOpen && (
         <div className="lg:hidden bg-white border-b border-[oklch(0.88_0.025_75)] shadow-lg">
           <nav className="flex flex-col" aria-label="Mobile navigation">
-  {navLinks.map((link) => (
-    <Link
-      key={link.name}
-      href={link.href}
-      onClick={() => setMobileOpen(false)}
-      className="px-4 py-3 text-sm font-semibold text-[oklch(0.18_0.05_14)] border-b border-[oklch(0.93_0.02_75)] tracking-wide hover:bg-[oklch(0.96_0.02_75)]"
-    >
-      {link.name}
-    </Link>
-  ))}
+            {navLinks.map((link) => (
+              <Link
+                key={link.name}
+                href={link.href}
+                onClick={() => setMobileOpen(false)}
+                className="px-4 py-3 text-sm font-semibold text-[oklch(0.18_0.05_14)] border-b border-[oklch(0.93_0.02_75)] tracking-wide hover:bg-[oklch(0.96_0.02_75)]"
+              >
+                {link.name}
+              </Link>
+            ))}
 
-  <div className="p-4">
-    <a
-      href="https://wa.me/919845366475"
-      className="flex items-center justify-center gap-2 bg-[oklch(0.33_0.11_14)] text-[oklch(0.98_0.015_75)] px-4 py-3 rounded text-sm font-semibold"
-    >
-      <MessageCircle className="size-4" />
-      WHATSAPP US
-    </a>
-  </div>
-</nav>
+            <div className="p-4">
+              <a
+                href="https://wa.me/919845366475"
+                className="flex items-center justify-center gap-2 bg-[oklch(0.33_0.11_14)] text-[oklch(0.98_0.015_75)] px-4 py-3 rounded text-sm font-semibold"
+              >
+                <MessageCircle className="size-4" />
+                WHATSAPP US
+              </a>
+            </div>
+          </nav>
         </div>
       )}
     </header>
