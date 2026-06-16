@@ -154,81 +154,94 @@ export default function HomePage() {
       <main className="flex-1">
 
         {/* Hero */}
-        <section className="relative h-[700px] overflow-hidden">
-  {/* Background Image */}
+        <section className="relative min-h-[65vh] sm:min-h-[80vh] md:min-h-screen overflow-hidden">
   <Image
     src="/images/herosection.png"
     alt="Prabhath Silks"
     fill
     priority
-    className="object-cover object-[center_10%]"
+    className="object-cover md:object-cover"
   />
 
   {/* Content */}
   <div className="absolute inset-0 flex items-center">
-    <div className="max-w-7xl mx-auto w-full px-6 lg:px-14">
-      <div className="max-w-xl">
-        <div className="text-2xl italic text-amber-700 mb-1">
+    <div className="max-w-7xl mx-auto w-full px-3 sm:px-6 lg:px-14">
+      <div className="max-w-sm sm:max-w-xl">
+
+        {/* Top text */}
+        <div className="text-sm sm:text-xl md:text-2xl italic text-amber-700 mb-1">
           Celebrating
         </div>
 
         <h1>
-          <span className="block text-7xl md:text-8xl font-bold text-amber-700">
+          <span className="block text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-bold text-amber-700 leading-none">
             50 YEARS
           </span>
 
-          <span className="block text-2xl md:text-3xl font-semibold tracking-widest mt-1">
+          <span className="block text-sm sm:text-xl md:text-3xl font-semibold tracking-wide sm:tracking-wider md:tracking-widest mt-1 sm:mt-2">
             OF ELEGANCE & TRUST
           </span>
 
-          <span className="block mt-2 text-sm font-medium tracking-widest border-y py-1 border-amber-700 text-center">
+          <span className="block mt-2 text-[10px] sm:text-sm font-medium tracking-widest border-y py-1 border-amber-700 text-center max-w-fit px-3 sm:px-4">
             — SINCE 1975 —
           </span>
-          <div className="flex items-center justify-center gap-2 mt-3">
-                <div className="h-px w-16" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
-                <span style={{ color: 'oklch(0.72 0.12 65)' }}>✦</span>
-                <div className="h-px w-16" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
-              </div>
+
+          <div className="flex items-center gap-2 mt-2 sm:mt-3">
+            <div
+              className="h-px w-8 sm:w-16"
+              style={{ backgroundColor: "oklch(0.72 0.12 65)" }}
+            />
+            <span style={{ color: "oklch(0.72 0.12 65)" }}>✦</span>
+            <div
+              className="h-px w-8 sm:w-16"
+              style={{ backgroundColor: "oklch(0.72 0.12 65)" }}
+            />
+          </div>
         </h1>
 
-        <p className="mt-4 max-w-md text-gray-700">
+        {/* Paragraph */}
+        <p className="mt-3 sm:mt-4 max-w-sm sm:max-w-md text-xs sm:text-base text-gray-700 leading-snug sm:leading-normal">
           From grand weddings to joyful festivals, we bring you outfits
           that turn moments into cherished memories.
         </p>
 
-        <div className="flex flex-nowrap gap-2 mt-8">
+        {/* Buttons */}
+        <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 mt-5 sm:mt-8">
+
           <Link
             href="/collections"
-            className="flex items-center gap-2 px-2 py-3 rounded-md text-sm font-semibold text-white"
+            className="flex items-center justify-center gap-2 px-4 py-2 sm:px-5 sm:py-3 rounded-md text-xs sm:text-sm font-semibold text-white"
             style={{ backgroundColor: "oklch(0.33 0.11 14)" }}
           >
             EXPLORE COLLECTIONS
-            <ArrowRight className="size-4" />
+            <ArrowRight className="size-3 sm:size-4" />
           </Link>
 
           <Link
             href="/contact"
-            className="flex items-center gap-2 px-5 py-3 rounded-md border text-sm font-semibold"
+            className="flex items-center justify-center gap-2 px-4 py-2 sm:px-5 sm:py-3 rounded-md border text-xs sm:text-sm font-semibold"
             style={{
               borderColor: "oklch(0.33 0.11 14)",
               color: "oklch(0.33 0.11 14)",
             }}
           >
-            <MapPin className="size-4" />
+            <MapPin className="size-3 sm:size-4" />
             VISIT SHOWROOM
           </Link>
 
           <a
             href="https://wa.me/919845366475"
-            className="flex items-center gap-2 px-5 py-3 rounded-md text-sm font-semibold text-white bg-green-500"
+            className="flex items-center justify-center gap-2 px-4 py-2 sm:px-5 sm:py-3 rounded-md text-xs sm:text-sm font-semibold text-white bg-green-500"
           >
             WHATSAPP US
           </a>
+
         </div>
+
       </div>
     </div>
   </div>
-        </section>
+</section>
 
         {/* Stats Bar */}
         <section className="bg-white shadow-sm border-y" style={{ borderColor: 'oklch(0.88 0.025 75)' }}>
@@ -331,9 +344,29 @@ export default function HomePage() {
         <section className="py-14 bg-white">
           <div className="max-w-7xl mx-auto px-4">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-              <div className="relative rounded overflow-hidden aspect-video">
-                <Image src="/images/store-exterior.png" alt="Prabhath Silks store exterior" fill className="object-cover" />
-              </div>
+              <div className="relative rounded overflow-hidden aspect-video group">
+
+  {/* Image */}
+  <Image
+    src="/images/pic1.png"
+    alt="Prabhath Silks store exterior"
+    fill
+    className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
+  />
+
+  {/* Overlay */}
+  <a
+    href="https://www.google.com/local/place/fid/0x3ba4aaec021c846b:0xbfafe7f4370f232/photosphere?iu=https://lh3.googleusercontent.com/gps-cs-s/APNQkAEHGLJ-FaUwFpeGvTSMYyRPuTyEPf6U36cK3QR2wXIHvbwrxLJxuyL_elr5dPwbNjr0fGBCspxB4rfUOGPL7_bXNgvB7FlT6mOTck7Xa7ickBb_I3JIDAQtkIog_NlBP7P-PcVgJQ%3Dw160-h106-k-no-pi-20-ya344.71924-ro-0-fo100&ik=CAoSF0NJSE0wb2dLRUlDQWdJQzE4Sm5SakFF"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="absolute inset-0 flex items-center justify-center bg-black/0 group-hover:bg-black/40 transition-all duration-300"
+  >
+    <span className="text-white font-semibold tracking-wide opacity-0 group-hover:opacity-100 transition-all duration-300">
+      VIEW MORE
+    </span>
+  </a>
+
+</div>
               <div>
                 <p className="text-xs tracking-[0.3em] font-semibold uppercase mb-2" style={{ color: 'oklch(0.72 0.12 65)' }}>SINCE 1975</p>
                 
@@ -362,6 +395,58 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* our brands */}
+        <section className="py-14" style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}>
+  <div className="max-w-7xl mx-auto px-4">
+
+    {/* Heading */}
+    <div className="text-center mb-10">
+      <h2
+        className="font-heading text-2xl font-bold uppercase tracking-widest"
+        style={{ color: 'oklch(0.18 0.05 14)' }}
+      >
+        OUR BRANDS
+      </h2>
+
+      <div className="flex items-center justify-center gap-2 mt-3">
+        <div className="h-px w-16" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
+        <span style={{ color: 'oklch(0.72 0.12 65)' }}>✦</span>
+        <div className="h-px w-16" style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}></div>
+      </div>
+    </div>
+
+    {/* Image Grid */}
+    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+      {[
+        "/images/b1.png",
+        "/images/b2.png",
+        "/images/b3.png",
+        "/images/b4.png",
+        "/images/b5.png",
+        "/images/b6.png",
+        "/images/b7.png",
+        "/images/b8.png",
+        "/images/b9.png",
+        "/images/b10.png",
+        "/images/b11.png",
+        "/images/b12.png",
+      ].map((src, idx) => (
+        <div
+          key={idx}
+          className="flex items-center justify-center p-3 bg-white rounded-xl shadow-sm hover:shadow-md transition"
+        >
+          <img
+            src={src}
+            alt={`Brand ${idx + 1}`}
+            className="max-h-16 object-contain"
+          />
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
 
         {/* Testimonials */}
         <section className="py-14" style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}>
@@ -401,23 +486,28 @@ export default function HomePage() {
   style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}
 >
   <div className="max-w-7xl mx-auto px-4">
-    <div className="flex items-center justify-between gap-4 mb-9 border rounded-md px-6 py-4"
-  style={{ borderColor: 'oklch(0.88 0.025 75)' ,backgroundColor:'oklch(0.92 0.03 78)'}}>
+    <div
+      className="flex flex-wrap lg:flex-nowrap items-center justify-center lg:justify-between gap-6 mb-9 border rounded-md px-4 sm:px-6 py-4"
+      style={{
+        borderColor: 'oklch(0.88 0.025 75)',
+        backgroundColor: 'oklch(0.92 0.03 78)',
+      }}
+    >
       {features.map((item) => {
         const Icon = item.icon
 
         return (
           <div
             key={item.text}
-            className="flex items-center gap-2"
+            className="flex items-center gap-2 w-full sm:w-auto justify-center"
           >
             <Icon
-              className="size-10 shrink-0"
+              className="size-7 sm:size-8 lg:size-10 shrink-0"
               style={{ color: 'oklch(0.72 0.12 65)' }}
             />
 
             <span
-              className="text-l font-semibold"
+              className="text-sm sm:text-base lg:text-lg font-semibold text-center"
               style={{ color: 'oklch(0.33 0.11 14)' }}
             >
               {item.text}

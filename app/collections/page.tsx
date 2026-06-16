@@ -138,7 +138,7 @@ export default function CollectionsPage() {
     alt="Collections"
     fill
     priority
-    className="object-cover object-right"
+    className="object-cover object-right opacity-50 md:opacity-100"
   />
 
   <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-14">
@@ -151,7 +151,7 @@ export default function CollectionsPage() {
       </p>
 
       <h1
-        className="font-heading font-bold text-6xl md:text-7xl uppercase tracking-tight"
+        className="font-heading font-bold text-5xl md:text-7xl uppercase tracking-tight"
         style={{ color: 'oklch(0.72 0.12 65)' }}
       >
         COLLECTIONS
@@ -277,7 +277,7 @@ export default function CollectionsPage() {
         </section>
 
         {/* CTA Assistance Banner */}
-<section className="max-w-7xl mx-auto px-4 mb-12">
+<section className="max-w-7xl mx-auto px-4 mb-10 sm:mb-12">
   <div className="relative rounded-lg overflow-hidden">
 
     {/* Background Image */}
@@ -286,37 +286,45 @@ export default function CollectionsPage() {
       alt="Personal Assistance"
       width={1200}
       height={300}
-      className="w-full h-85 object-cover-top"
+      className="w-full h-[220px] sm:h-[280px] md:h-[320px] object-cover opacity-80 md:opacity-100"
     />
 
     {/* Overlay */}
-    <div className="absolute inset-0 flex items-center justify-between px-6">
+    <div className="absolute inset-0 flex flex-col md:flex-row items-center justify-center md:justify-between px-4 sm:px-6 gap-4 md:gap-0">
 
-      {/* Center Text */}
-      <div className="text-left">
+      {/* Text */}
+      <div className="text-center md:text-left max-w-md">
+
         <h2
-          className="text-3xl font-semibold"
-          style={{ color: 'oklch(0.98 0.015 75)' }}
+          className="
+            text-lg sm:text-2xl md:text-3xl font-semibold leading-snug
+            text-[oklch(0.98_0.015_75)]
+          "
         >
           Can&apos;t find what you&apos;re looking for?
         </h2>
 
         <p
-          className="text-xl mt-1"
-          style={{ color: 'oklch(0.80 0.03 75)' }}
+          className="
+            text-sm sm:text-lg md:text-xl mt-1 sm:mt-2 leading-snug
+            text-[oklch(0.80_0.03_75)]
+          "
         >
           Our experts are here to help you choose the perfect outfit.
         </p>
+
       </div>
 
-      {/* Right Button */}
+      {/* Button */}
       <a
         href="https://wa.me/919845366475"
-        className="flex items-center gap-2 px-4 py-2 rounded-md font-semibold text-l whitespace-nowrap"
-        style={{
-          backgroundColor: 'oklch(0.72 0.12 65)',
-          color: 'oklch(0.18 0.05 14)',
-        }}
+        className="
+          flex items-center gap-2 whitespace-nowrap
+          px-4 py-2 sm:px-5 sm:py-2.5
+          rounded-md font-semibold
+          text-xs sm:text-sm md:text-base
+          bg-[oklch(0.72_0.12_65)] text-[oklch(0.18_0.05_14)]
+        "
       >
         <svg className="size-4" fill="currentColor" viewBox="0 0 24 24">
           {/* WhatsApp icon */}
@@ -325,7 +333,6 @@ export default function CollectionsPage() {
       </a>
 
     </div>
-
   </div>
 </section>
       </main>

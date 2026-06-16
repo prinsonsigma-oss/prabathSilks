@@ -146,7 +146,7 @@ export default function AboutPage() {
 
         {/* Hero */}
         <section
-  className="relative overflow-hidden min-h-[600px] flex items-center"
+  className="relative overflow-hidden min-h-[520px] sm:min-h-[600px] flex items-center"
   style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}
 >
   {/* Background Image */}
@@ -155,51 +155,71 @@ export default function AboutPage() {
     alt="About Us"
     fill
     priority
-    className="object-cover object-[center_22%]"
+    className="object-cover object-[center_22%] opacity-50 md:opacity-100"
   />
 
   {/* Content Overlay */}
-  <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-14">
-    <div className="max-w-xl">
+  <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-14">
+    <div className="max-w-sm sm:max-w-xl md:max-w-xl">
+
+      {/* Tag */}
       <p
-        className="text-l tracking-[0.3em] font-semibold uppercase mb-3"
-        style={{ color: 'oklch(0.72 0.12 65)' }}
+        className="
+          text-xs sm:text-sm tracking-[0.25em] sm:tracking-[0.3em]
+          font-semibold uppercase mb-2 sm:mb-3
+          text-[oklch(0.72_0.12_65)sm:text-[oklch(0.72_0.12_65)]
+        "
       >
         ABOUT US
       </p>
 
+      {/* Heading */}
       <h1
-        className="font-heading text-4xl md:text-5xl font-bold mb-4"
-        style={{ color: 'oklch(0.33 0.11 14)' }}
+        className="
+          font-heading font-bold mb-3 sm:mb-4 leading-snug sm:leading-tight
+          text-2xl sm:text-4xl md:text-5xl
+          text-[oklch(0.33_0.11_14) sm:text-[oklch(0.33_0.11_14)]
+        "
       >
         A Legacy Woven With Trust & Tradition
       </h1>
 
+      {/* Paragraph 1 */}
       <p
-        className="text-l leading-relaxed mb-3"
-        style={{ color: 'oklch(0.45 0.05 14)' }}
+        className="
+          text-xs sm:text-base leading-snug sm:leading-relaxed mb-2 sm:mb-3
+          text-black sm:text-[oklch(0.45_0.05_14)]
+        "
       >
         For nearly five decades, Prabhath Silks has been more than just a store
-        – it has been a part of celebrations, traditions and beautiful
-        memories.
+        – it has been a part of celebrations, traditions and beautiful memories.
       </p>
 
+      {/* Paragraph 2 */}
       <p
-        className="text-l leading-relaxed mb-6"
-        style={{ color: 'oklch(0.45 0.05 14)' }}
+        className="
+          text-xs sm:text-base leading-snug sm:leading-relaxed mb-4 sm:mb-6
+          text-yellow sm:text-[oklch(0.45_0.05_14)]
+        "
       >
         Since 1975, we have proudly served generations of families in Moodbidri
-        and beyond with authentic silk collections, premium fabrics and
-        heartfelt service.
+        and beyond with authentic silk collections, premium fabrics and heartfelt service.
       </p>
 
+      {/* Button */}
       <Link
         href="/50-years-journey"
-        className="inline-flex items-center gap-2 px-5 py-2.5 rounded text-sm font-semibold text-white"
+        className="
+          inline-flex items-center gap-2 font-semibold rounded
+          px-4 py-2 sm:px-5 sm:py-2.5
+          text-xs sm:text-sm
+          text-white
+        "
         style={{ backgroundColor: 'oklch(0.33 0.11 14)' }}
       >
-        OUR JOURNEY <ArrowRight className="size-4" />
+        OUR JOURNEY <ArrowRight className="size-3 sm:size-4" />
       </Link>
+
     </div>
   </div>
 </section>
@@ -224,83 +244,69 @@ export default function AboutPage() {
 
         {/* Vision & Mission */}
        <section className="relative overflow-hidden min-h-[500px] flex items-center bg-white">
+
   <Image
     src="/images/mission.png"
     alt="Vision and Mission"
     fill
     priority
-    className="object-cover object-right-top"
+    className="object-cover object-right-top opacity-50 md:opacity-100"
   />
 
   <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-14">
     <div className="max-w-xl flex flex-col gap-8">
+
+      {/* VISION */}
       <div className="flex gap-4 items-start">
+
         <div
-          className="size-14 rounded flex items-center justify-center shrink-0"
-          style={{ backgroundColor: 'oklch(0.96 0.03 70)' }}
+          className="size-14 rounded flex items-center justify-center shrink-0 bg-[oklch(0.96_0.03_70)]"
         >
           <Eye
-            className="size-10"
-            style={{ color: 'oklch(0.72 0.12 65)' }}
+            className="size-10 text-black md:text-[oklch(0.72_0.12_65)]"
           />
         </div>
 
         <div>
-          <h2
-            className="font-heading font-bold text-xl mb-2"
-            style={{ color: 'oklch(0.18 0.05 14)' }}
-          >
+          <h2 className="font-heading font-bold text-xl mb-2 text-black md:text-[oklch(0.18_0.05_14)]">
             OUR VISION
           </h2>
 
-          <div
-            className="h-px w-10 mb-3"
-            style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}
-          />
+          <div className="h-px w-10 mb-3 bg-black md:bg-[oklch(0.72_0.12_65)]" />
 
-          <p
-            className="text-l leading-relaxed"
-            style={{ color: 'oklch(0.45 0.05 14)' }}
-          >
+          <p className="text-l leading-relaxed text-black md:text-[oklch(0.45_0.05_14)]">
             To be the most trusted traditional and family fashion destination
             in Coastal Karnataka.
           </p>
         </div>
       </div>
 
+      {/* MISSION */}
       <div className="flex gap-4 items-start">
+
         <div
-          className="size-14 rounded flex items-center justify-center shrink-0"
-          style={{ backgroundColor: 'oklch(0.96 0.03 70)' }}
+          className="size-14 rounded flex items-center justify-center shrink-0 bg-[oklch(0.96_0.03_70)]"
         >
           <Target
-            className="size-10"
-            style={{ color: 'oklch(0.72 0.12 65)' }}
+            className="size-10 text-black md:text-[oklch(0.72_0.12_65)]"
           />
         </div>
 
         <div>
-          <h2
-            className="font-heading font-bold text-xl mb-2"
-            style={{ color: 'oklch(0.18 0.05 14)' }}
-          >
+          <h2 className="font-heading font-bold text-xl mb-2 text-black md:text-[oklch(0.18_0.05_14)]">
             OUR MISSION
           </h2>
 
-          <div
-            className="h-px w-10 mb-3"
-            style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}
-          />
+          <div className="h-px w-10 mb-3 bg-black md:bg-[oklch(0.72_0.12_65)]" />
 
-          <p
-            className="text-l leading-relaxed"
-            style={{ color: 'oklch(0.45 0.05 14)' }}
-          >
+          <p className="text-l leading-relaxed text-black md:text-[oklch(0.45_0.05_14)]">
             To celebrate every occasion with clothing that carries
             authenticity, love, and timeless beauty.
           </p>
         </div>
+
       </div>
+
     </div>
   </div>
 </section>

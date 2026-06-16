@@ -7,8 +7,8 @@ import { ArrowRight } from 'lucide-react'
 const timelineItems = [
   {
     year: '1975',
-    title: 'The Beginning',
-    desc: 'Prabhath Silks was established in Moodbidri with a vision to bring quality and authenticity to every family.',
+    title: 'A Humble Beginning',
+    desc: 'The story of Prabath Silks began in 1975 when Founder Shri Prabhachandra Jain started a small family showroom of just 100 sq. ft. With dedication, honesty, and a commitment to quality, the foundation for a trusted textile brand was laid.',
     image: '/images/1975.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -19,8 +19,8 @@ const timelineItems = [
   },
   {
     year: '1985',
-    title: 'Growing Together',
-    desc: 'Expanded our collections and earned the trust of thousands of families across the region.',
+    title: 'First Expansion',
+    desc: "As customer trust grew, Prabath Silks expanded by opening a new branch and launching the Prabath Pillow & Bed Shop. Operating from a 400 sq. ft. space, this marked the company's first major milestone and broadened its product offerings.",
     image: '/images/1985.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -32,9 +32,9 @@ const timelineItems = [
     ),
   },
   {
-    year: '2000',
-    title: 'A Trusted Name',
-    desc: 'Became a preferred destination for weddings, festivals and every special occasion.',
+    year: '1997',
+    title: 'Growing with Customers',
+    desc: 'Driven by increasing demand and customer loyalty, the family showroom expanded to 1,000 sq. ft., offering a wider collection of fabrics, garments, and household essentials under one roof.',
     image: '/images/2000.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -45,9 +45,9 @@ const timelineItems = [
     ),
   },
   {
-    year: '2015',
-    title: 'Modern & Better',
-    desc: 'Upgraded to a modern showroom experience while staying true to our roots.',
+    year: '2010',
+    title: 'A New Era of Retail',
+    desc: 'Prabath Silks entered a new phase of growth by expanding to a 5,000 sq. ft. showroom. This transformation enhanced the shopping experience and strengthened its position as a leading destination for quality textiles and fashion.',
     image: '/images/2015.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -57,9 +57,9 @@ const timelineItems = [
     ),
   },
   {
-    year: '2025',
-    title: 'Celebrating 50 Years',
-    desc: 'Half a century of love, trust and timeless fashion. Thank you for being part of our journey.',
+    year: '2022',
+    title: 'A Landmark Achievement',
+    desc: 'On 6th November 2022, Prabath Silks achieved its biggest milestone with the inauguration of a magnificent 30,000 sq. ft. showroom. This state-of-the-art retail destination brought together an extensive range of fashion, textiles, home furnishings, and lifestyle products, reflecting nearly five decades of trust and excellence.',
     image: '/images/50yrs.png',
     isLast: true,
     icon: (
@@ -270,7 +270,7 @@ export default function FiftyYearsJourneyPage() {
                 <div key={item.year} className="text-center">
                   <div className="font-heading font-bold text-3xl" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.year}</div>
                   <div className="font-bold text-xl tracking-wide mt-1" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.title}</div>
-                  <p className="text-l mt-2 leading-relaxed" style={{ color: 'oklch(0.55 0.04 14)' }}>{item.desc}</p>
+                  <p className="text-l mt-2 leading-relaxed" style={{ color: 'black' }}>{item.desc}</p>
                 </div>
               ))}
             </div>
@@ -336,45 +336,50 @@ export default function FiftyYearsJourneyPage() {
         </section>
 
         {/* CTA Banner */}
-       <section
-  className="relative py-14 h-[500px] overflow-hidden"
+      <section
+  className="relative py-10 sm:py-14 h-[420px] sm:h-[500px] overflow-hidden"
   style={{ backgroundColor: 'oklch(0.96 0.03 70)' }}
 >
   {/* Background Image */}
-  
   <Image
     src="/images/50info.png"
     alt="Generations of happy families at Prabhath Silks"
     fill
-    className="object-cover"
+    className="object-cover object-[10%_center] opacity-60 md:opacity-100"
   />
 
   {/* Optional overlay for readability */}
-  <div className="absolute" />
+  <div className="absolute inset-0 bg-black/10 sm:bg-transparent" />
 
   {/* Content Layer */}
   <div className="absolute inset-0 flex items-center">
-    <div className="max-w-7xl mx-auto w-full px-4 flex justify-end">
+    <div className="max-w-7xl mx-auto w-full px-4 flex justify-center sm:justify-end">
 
-      {/* Right aligned text box */}
-      <div className="max-w-2xl text-right">
+      {/* Text Box */}
+      <div className="max-w-md sm:max-w-2xl text-center sm:text-right">
 
         <p
-          className="font-heading text-3xl md:text-3xl font-medium leading-snug mb-6"
-          style={{ color: 'oklch(0.33 0.11 14)' }}
+          className="
+            font-heading font-medium leading-snug
+            text-lg sm:text-2xl md:text-3xl
+            mb-4 sm:mb-6
+           text-[oklch(0.33_0.11_14)]
+          "
         >
           “From grand weddings to joyful festivals, we bring you outfits that turn moments into cherished memories.”
         </p>
 
         <Link
           href="/collections"
-          className="inline-flex items-center gap-2 px-6 py-3 rounded text-sm font-bold transition-colors"
-          style={{
-            backgroundColor: 'oklch(0.33 0.11 14)',
-            color: 'oklch(0.98 0.015 75)'
-          }}
+          className="
+            inline-flex items-center gap-2 font-bold transition-colors
+            px-4 py-2 sm:px-6 sm:py-3
+            text-xs sm:text-sm
+            rounded
+            bg-[oklch(0.33_0.11_14)] text-[oklch(0.98_0.015_75)]
+          "
         >
-          EXPLORE OUR COLLECTIONS <ArrowRight className="size-4" />
+          EXPLORE OUR COLLECTIONS <ArrowRight className="size-3 sm:size-4" />
         </Link>
 
       </div>
