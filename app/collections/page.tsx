@@ -286,7 +286,7 @@ export default function CollectionsPage() {
       alt="Personal Assistance"
       width={1200}
       height={300}
-      className="w-full h-[220px] sm:h-[280px] md:h-[320px] object-cover opacity-80 md:opacity-100"
+      className="w-full h-[220px] sm:h-[280px] md:h-[550px] object-cover opacity-80 md:opacity-100"
     />
 
     {/* Overlay */}

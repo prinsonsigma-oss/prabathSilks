@@ -11,7 +11,7 @@ const navLinks = [
   { name: 'ABOUT US', href: '/about' },
   { name: 'COLLECTIONS', href: '/collections' },
   { name: '50 YEARS JOURNEY', href: '/50-years-journey' },
-  // { name: 'GALLERY', href: '/gallery' },
+  { name: 'CERTIFICATIONS', href: '/certification' },
   // { name: 'TESTIMONIALS', href: '/testimonials' },
   { name: 'CONTACT US', href: '/contact' },
 ]

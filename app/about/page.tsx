@@ -242,6 +242,294 @@ export default function AboutPage() {
           </div>
         </section>
 
+        <section className="py-16 md:py-10 bg-white">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-14">
+
+    <div className="text-center mb-10">
+      <p
+        className="text-xl tracking-[0.3em] font-semibold uppercase mb-3"
+        style={{ color: 'oklch(0.72 0.12 65)' }}
+      >
+        OUR STORY
+      </p>
+
+      <h2
+        className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl mb-4"
+        style={{ color: 'oklch(0.33 0.11 14)' }}
+      >
+        The Inspiring Journey of Prabhath Silks
+      </h2>
+
+      <div
+        className="h-px w-24 mx-auto"
+        style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}
+      />
+    </div>
+
+    <div
+      className="text-base sm:text-lg leading-relaxed text-justify space-y-6"
+      style={{ color: 'oklch(0.45 0.05 14)' }}
+    >
+      <p>
+        The story of Prabhath Silks is a story of vision, hard work, perseverance,
+        and an unwavering commitment to customer satisfaction.
+      </p>
+
+      <p>
+        Shri Prabhachandra Jain, the founder of Prabhath Silks, was born in 1948 as
+        the eldest son among seven children to Shri Kumara Poovani and Smt.
+        Chandravathi. His father was a respected agriculturist from Kodle House,
+        Valpady, a village situated about 12 kilometers from Moodbidri.
+      </p>
+
+      <p>
+        From a young age, Prabhachandra Jain understood the value of hard work and
+        responsibility. He completed his primary education up to 5th standard at
+        Peribettu Government Lower Primary School. He pursued his 6th and 7th
+        standards at Holy Angel Higher Elementary School and completed his high
+        school education from 8th to 10th standard at Jawaharlal High School,
+        Makki, Shirthady.
+      </p>
+
+      <p>
+        After completing his education, he began his career in Gadag, where he
+        worked as a waiter at the renowned Durga Vilas Hotel. His sincerity,
+        dedication, and commitment to work soon earned him a promotion to the
+        position of cashier. Later, he returned to Moodbidri and worked at Modern
+        Chit Fund, where he was responsible for collecting payments from borrowers.
+      </p>
+
+      <p>
+        Despite holding stable jobs, he nurtured a dream of becoming an
+        entrepreneur. Determined to build something of his own, he established
+        Prabhath Cloth Stores in 1975. The business started in a modest
+        100-square-foot municipal rented shop located inside the Moodbidri market.
+      </p>
+
+      <p>
+        Those early years were marked by tremendous dedication. Every day,
+        Prabhachandra Jain travelled nearly 12 kilometers by bicycle from Valpady
+        to Moodbidri, operated the shop throughout the day, and returned home in
+        the evening. His commitment, honesty, and customer-first approach gradually
+        earned the trust of the local community.
+      </p>
+
+      <p>
+        In 1977, he married Smt. Sunanda Jain, who became his pillar of strength
+        and unwavering support throughout his entrepreneurial journey. Her
+        encouragement and dedication played a vital role in the growth of the
+        business over the decades.
+      </p>
+
+      <p>
+        As customer trust continued to grow, the business expanded steadily. In
+        1984, he ventured into a new segment by opening Prabhath Pillow & Bed Shop,
+        catering to customers’ sleeping and home comfort needs.
+      </p>
+
+      <p>
+        In 1986, along with his younger brother, he shifted to a larger
+        200-square-foot municipal rented showroom outside the market area,
+        providing customers with a better shopping experience and a wider range of
+        products.
+      </p>
+
+      <p>
+        A major milestone came in 1997 when he established a 1,000-square-foot own
+        showroom on the main road of Moodbidri under the name PRABHATH SILKS. This
+        marked the beginning of a new era. Over the years, the showroom was
+        progressively expanded and eventually grew to nearly 5,000 square feet by
+        2022, becoming one of the most trusted family shopping destinations in the
+        region.
+      </p>
+
+      <p>
+        By 2022, the growing customer base created a need for a more spacious
+        showroom with better amenities and ample parking facilities. Recognizing
+        these evolving customer expectations, Prabhath Silks established a
+        magnificent new showroom just 50 meters away from the existing location.
+      </p>
+
+      <p>
+        The new landmark showroom spans approximately 30,000 square feet,
+        featuring basement parking and three spacious floors dedicated to different
+        categories of fashion and lifestyle products. With premium ethnic wear,
+        bridal collections, branded apparel, and modern shopping amenities, the
+        showroom was designed to offer customers a world-class shopping experience
+        while keeping pace with the latest fashion trends.
+      </p>
+
+      <p>
+        This remarkable growth was made possible by the overwhelming support,
+        blessings, and trust of customers and the people of Moodbidri. The
+        foundation of this success has always been the commitment to providing
+        quality products, honest service, and customer satisfaction, values that
+        continue to define Prabhath Silks today.
+      </p>
+
+      <p>
+        Prabhachandra Jain and Sunanda Jain are blessed with four children—
+        Poornachandra Jain, Prapoorna, Sampoorna, and Prathapchandra Jain. Today,
+        the business is actively managed by Poornachandra Jain and his wife Apeksha
+        Jain, and Prathapchandra Jain and his wife Aishwarya Jain, carrying
+        forward the legacy built by their parents with the same dedication,
+        integrity, and vision.
+      </p>
+
+      <p>
+        The success story of Prabhath Silks is not only the result of the
+        founder’s hard work and the family’s support, but also a reflection of the
+        dedication, loyalty, and commitment of the employees who have been part of
+        this journey over the years. Their sincere service, tireless efforts, and
+        contribution towards the growth of the organization have played a
+        significant role in building Prabhath Silks into the trusted name it is
+        today. The management gratefully acknowledges and values the contribution
+        of every staff member who has been a part of this remarkable journey.
+      </p>
+
+      <p>
+        From a humble 100-square-foot rented shop to a 30,000-square-foot retail
+        landmark, the journey of Prabhath Silks stands as a testament to
+        determination, hard work, family values, the dedication of its employees,
+        and the enduring trust of generations of customers.
+      </p>
+
+      <p className="font-semibold text-center pt-4">
+        Since 1975 – A Tradition of Trust, Quality and Service
+      </p>
+
+      <p className="italic text-center">
+        “For over five decades, every fabric we sell carries our promise of
+        quality, every customer we serve strengthens our bond of trust, and every
+        smile we earn inspires us to serve better.”
+      </p>
+
+      <p className="font-bold text-center">
+        PRABHATH SILKS
+        <br />
+        Where Trust Meets Tradition.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+{/* Our Team */}
+<section
+  className="py-16 md:py-5"
+  style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}
+>
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-14">
+
+    {/* Heading */}
+    <div className="text-center mb-1">
+      <p
+        className="text-xl tracking-[0.3em] font-semibold uppercase mb-3"
+        style={{ color: 'oklch(0.72 0.12 65)' }}
+      >
+        OUR TEAM
+      </p>
+
+      <h2
+        className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl mb-4"
+        style={{ color: 'oklch(0.33 0.11 14)' }}
+      >
+        Meet The People Behind Prabhath Silks
+      </h2>
+
+      <div
+        className="h-px w-24 mx-auto"
+        style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}
+      />
+    </div>
+
+    {/* Team Grid */}
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+      <div className="text-center">
+        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
+          <Image
+            src="/images/head.jpeg"
+            alt="Poornachandra Jain"
+            fill
+            className="object-cover"
+          />
+        </div>
+
+        <h3
+          className="font-heading font-semibold text-lg"
+          style={{ color: 'oklch(0.33 0.11 14)' }}
+        >
+          Poornachandra Jain
+        </h3>
+      </div>
+
+      <div className="text-center">
+        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
+          <Image
+            src="/images/apek.jpeg"
+            alt="Apeksha Jain"
+            fill
+            className="object-cover"
+          />
+        </div>
+
+        <h3
+          className="font-heading font-semibold text-lg"
+          style={{ color: 'oklch(0.33 0.11 14)' }}
+        >
+          Apeksha Jain
+        </h3>
+{/* 
+        <p
+          className="text-sm mt-1"
+          style={{ color: 'oklch(0.55 0.04 14)' }}
+        >
+          Director
+        </p> */}
+      </div>
+
+      <div className="text-center">
+        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
+          <Image
+            src="/images/prathap.jpeg"
+            alt="Prathapchandra Jain"
+            fill
+            className="object-cover"
+          />
+        </div>
+
+        <h3
+          className="font-heading font-semibold text-lg"
+          style={{ color: 'oklch(0.33 0.11 14)' }}
+        >
+          Prathapchandra Jain
+        </h3>
+      </div>
+
+      <div className="text-center">
+        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
+          <Image
+            src="/images/aish.jpeg"
+            alt="Aishwarya Jain"
+            fill
+            className="object-cover"
+          />
+        </div>
+
+        <h3
+          className="font-heading font-semibold text-lg"
+          style={{ color: 'oklch(0.33 0.11 14)' }}
+        >
+          Aishwarya Jain
+        </h3>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
         {/* Vision & Mission */}
        <section className="relative overflow-hidden min-h-[500px] flex items-center bg-white">
 

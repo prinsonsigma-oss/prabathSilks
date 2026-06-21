@@ -270,7 +270,7 @@ export default function FiftyYearsJourneyPage() {
                 <div key={item.year} className="text-center">
                   <div className="font-heading font-bold text-3xl" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.year}</div>
                   <div className="font-bold text-xl tracking-wide mt-1" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.title}</div>
-                  <p className="text-l mt-2 leading-relaxed" style={{ color: 'black' }}>{item.desc}</p>
+                  <p className="text-l mt-2 leading-relaxed text-justify" style={{ color: 'black' }}>{item.desc}</p>
                 </div>
               ))}
             </div>

@@ -1,18 +1,13 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Playfair_Display, Inter } from 'next/font/google'
+import { Poppins } from 'next/font/google'
 import './globals.css'
 
-const playfairDisplay = Playfair_Display({
-  variable: '--font-playfair',
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-})
 
-const inter = Inter({
-  variable: '--font-inter',
-  subsets: ['latin'],
+const poppins = Poppins({
   weight: ['300', '400', '500', '600', '700'],
+  subsets: ['latin'],
+  variable: '--font-poppins',
 })
 
 export const metadata: Metadata = {
@@ -50,11 +45,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfairDisplay.variable} ${inter.variable} bg-background`}
+      className={`${poppins.variable} ${poppins.variable} bg-background`}
       style={
         {
-          '--font-heading': `var(--font-playfair), 'Georgia', serif`,
-          '--font-sans': `var(--font-inter), 'Inter', sans-serif`,
+          '--font-heading': `var(--font-poppins)`,
+          '--font-sans': `var(--font-poppins), 'Inter', sans-serif`,
         } as React.CSSProperties
       }
     >
