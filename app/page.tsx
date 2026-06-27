@@ -341,17 +341,17 @@ export default function HomePage() {
         </section>
 
         {/* Store Story */}
-        <section className="py-14 bg-white">
+        <section className="py-14 bg-white min-h-[600px]">
           <div className="max-w-7xl mx-auto px-4">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-              <div className="relative rounded overflow-hidden aspect-video group">
+              <div className="relative h-[500px] rounded overflow-hidden group">
 
   {/* Image */}
   <Image
-    src="/images/pic1.png"
+    src="/images/dest.png"
     alt="Prabhath Silks store exterior"
     fill
-    className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
+    className="object-cover  object-top transition-transform duration-300 group-hover:scale-105"
   />
 
   {/* Overlay */}

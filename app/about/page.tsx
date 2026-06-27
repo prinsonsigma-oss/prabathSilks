@@ -133,7 +133,7 @@ const whyUs = [
 
 const galleryImages = [
   { src: '/images/authetic.png', label: 'Authentic Silk Collections' },
-  { src: '/images/AC.png', label: 'Spacious AC Showroom' },
+  { src: '/images/AC1.png', label: 'Spacious AC Showroom' },
   { src: '/images/occasion.png', label: 'Everything For Every Occasion' },
   { src: '/images/families.png', label: 'Generations Of Happy Families' },
 ]
@@ -146,12 +146,12 @@ export default function AboutPage() {
 
         {/* Hero */}
         <section
-  className="relative overflow-hidden min-h-[520px] sm:min-h-[600px] flex items-center"
+  className="relative overflow-hidden min-h-[520px] sm:min-h-[980px] flex items-center"
   style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}
 >
   {/* Background Image */}
   <Image
-    src="/images/aboutus.png"
+    src="/images/about.png"
     alt="About Us"
     fill
     priority

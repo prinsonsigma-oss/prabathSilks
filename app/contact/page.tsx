@@ -30,13 +30,13 @@ const contactCards = [
   {
     icon: <Clock className="size-6" />,
     label: 'STORE TIMINGS',
-    lines: ['9:00 AM – 9:30 PM'],
+    lines: ['9:00 AM – 9:00 PM'],
     href: null,
   },
   {
     icon: <MapPin className="size-6" />,
     label: 'VISIT US',
-    lines: ['Opp. Bus Stand, Moodbidri,', 'Karnataka – 574227'],
+    lines: ['Behind new Municipal Market Building,Nagarkaate Road,Moodbidri,', 'Karnataka – 574227'],
     href: 'https://maps.google.com/?q=Prabhath+Silks+Moodbidri',
   },
 ]

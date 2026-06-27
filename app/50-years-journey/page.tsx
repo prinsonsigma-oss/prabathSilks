@@ -141,27 +141,27 @@ export default function FiftyYearsJourneyPage() {
 
         {/* Hero Banner */}
         <section
-  className="relative overflow-hidden min-h-[600px] flex items-center"
+  className="relative overflow-hidden min-h-[900px] flex items-center"
   style={{ backgroundColor: 'oklch(0.22 0.08 14)' }}
 >
   {/* Background Image */}
   <Image
-    src="/images/aboutus.png"
+    src="/images/50new.png"
     alt="Prabhath Silks Heritage"
     fill
     priority
-    className="object-cover object-center opacity-80"
+    className="object-cover object-center opacity-100"
   />
 
   {/* Dark overlay gradient */}
   <div
     className="absolute inset-0"
-    style={{
-      background:
-        'linear-gradient(to right, oklch(0.22 0.08 14) 20%, transparent 100%)',
-    }}
+    // style={{
+    //   background:
+    //     'linear-gradient(to right, oklch(0.22 0.08 14) 20%, transparent 100%)',
+    // }}
   />
-  <div className="absolute left-1/2 top-[80%] -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block">
+  {/* <div className="absolute left-1/2 top-[80%] -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block">
     <Image
       src="/images/50bg.png"
       alt="Center Visual"
@@ -169,7 +169,7 @@ export default function FiftyYearsJourneyPage() {
       height={350}
       className="object-contain"
     />
-  </div>
+  </div> */}
 
   {/* Content Overlay */}
   <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-14">
@@ -177,7 +177,7 @@ export default function FiftyYearsJourneyPage() {
 
       <p
         className="text-2xl tracking-[0.3em] font-semibold uppercase mb-3"
-        style={{ color: 'oklch(0.72 0.12 65)' }}
+        style={{ color: 'oklch(0.33 0.11 14)' }}
       >
         — OUR —
       </p>
@@ -185,14 +185,14 @@ export default function FiftyYearsJourneyPage() {
       <h1 className="font-heading mb-4 leading-tight">
         <span
           className="block font-bold text-5xl md:text-7xl"
-          style={{ color: 'oklch(0.72 0.12 65)' }}
+          style={{ color: 'oklch(0.33 0.11 14)' }}
         >
           50 YEARS
         </span>
 
         <span
           className="block font-medium italic text-3xl md:text-5xl mt-2"
-          style={{ color: 'oklch(0.98 0.015 75)' }}
+          style={{ color: 'oklch(0.33 0.11 14)' }}
         >
           Journey
         </span>
@@ -205,7 +205,7 @@ export default function FiftyYearsJourneyPage() {
 
       <p
         className="text-sm tracking-widest uppercase"
-        style={{ color: 'oklch(0.72 0.12 65)' }}
+        style={{ color: 'black' }}
       >
         OF TRUST, TRADITION & TIMELESS ELEGANCE
       </p>
