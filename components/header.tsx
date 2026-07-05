@@ -56,15 +56,15 @@ export function Header() {
 
       {/* Main nav */}
       <div className="bg-[oklch(1_0_0)] shadow-sm border-b border-[oklch(0.88_0.025_75)]">
-        <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-6">
+        <div className="max-w-7xl mx-auto  h-16 flex items-center justify-between gap-6">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 shrink-0">
 
             <Image
               src="/images/logo.png"
               alt="logo"
-              width={120}
-              height={120}
+              width={210}
+              height={210}
               className="object-contain"
             />
 

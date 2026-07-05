@@ -80,11 +80,11 @@ export default function ContactPage() {
 >
   {/* Background Image */}
   <Image
-    src="/images/aboutus.png"
+    src="/images/about.png"
     alt="Prabhath Silks Showroom"
     fill
     priority
-    className="object-cover object-center opacity-70 md:opacity-100"
+    className="object-cover object-[center_22%] opacity-70 md:opacity-100"
   />
 
   {/* Content Overlay */}

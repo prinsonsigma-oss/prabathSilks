@@ -1,8 +1,12 @@
+'use client';
+import { useState } from "react";
 import Link from 'next/link'
 import Image from 'next/image'
 import { MapPin, Phone, Mail, Clock } from 'lucide-react'
+import ComingSoonModal from "@/app/comingsoon/page";
 
 export function Footer() {
+  const [openModal, setOpenModal] = useState(false);
   return (
     <footer className="bg-[oklch(0.22_0.08_14)] text-[oklch(0.85_0.03_75)]">
       <div className="max-w-7xl mx-auto px-4 pt-12 pb-6">
@@ -80,20 +84,20 @@ export function Footer() {
             </h3>
             <ul className="flex flex-col gap-2">
               {[
-                { name: 'Wedding Collection', href: '/collections/wedding' },
-                { name: 'Sarees Collection', href: '/collections/sarees' },
-                { name: 'Ethnic Wear Collection', href: '/collections/ethnic-wear' },
-                { name: "Women's Wear Collection", href: '/collections/womens-wear' },
-                { name: "Men's Wear Collection", href: '/collections/mens-wear' },
-                { name: 'Kids Wear Collection', href: '/collections/kids-wear' },
-              ].map((link) => (
-                <li key={link.name}>
-                  <Link
-                    href={link.href}
-                    className="text-xs text-[oklch(0.75_0.03_75)] hover:text-[oklch(0.72_0.12_65)] transition-colors"
+                'Wedding Collection',
+                'Sarees Collection',
+                'Ethnic Wear Collection',
+                "Women's Wear Collection",
+                "Men's Wear Collection",
+                'Kids Wear Collection',
+              ].map((name) => (
+                <li key={name}>
+                  <button
+                    onClick={() => setOpenModal(true)}
+                    className="text-xs text-[oklch(0.75_0.03_75)] hover:text-[oklch(0.72_0.12_65)] transition-colors text-left"
                   >
-                    {link.name}
-                  </Link>
+                    {name}
+                  </button>
                 </li>
               ))}
             </ul>
@@ -189,6 +193,10 @@ export function Footer() {
           </p>
         </div>
       </div>
+      <ComingSoonModal
+        open={openModal}
+        onClose={() => setOpenModal(false)}
+      />
     </footer>
   )
 }

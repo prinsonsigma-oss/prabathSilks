@@ -21,7 +21,7 @@ const timelineItems = [
     year: '1985',
     title: 'First Expansion',
     desc: "As customer trust grew, Prabath Silks expanded by opening a new branch and launching the Prabath Pillow & Bed Shop. Operating from a 400 sq. ft. space, this marked the company's first major milestone and broadened its product offerings.",
-    image: '/images/1985.png',
+    image: '/images/2000.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="1.5">
         <circle cx="11" cy="11" r="4"/>
@@ -35,7 +35,7 @@ const timelineItems = [
     year: '1997',
     title: 'Growing with Customers',
     desc: 'Driven by increasing demand and customer loyalty, the family showroom expanded to 1,000 sq. ft., offering a wider collection of fabrics, garments, and household essentials under one roof.',
-    image: '/images/2000.png',
+    image: '/images/1985.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
         <circle cx="16" cy="11" r="5"/>
@@ -58,6 +58,19 @@ const timelineItems = [
   },
   {
     year: '2022',
+    title: 'A Landmark Achievement',
+    desc: 'On 6th November 2022, Prabath Silks achieved its biggest milestone with the inauguration of a magnificent 30,000 sq. ft. showroom. This state-of-the-art retail destination brought together an extensive range of fashion, textiles, home furnishings, and lifestyle products, reflecting nearly five decades of trust and excellence.',
+    image: '/images/foot.png',
+    isLast: true,
+    icon: (
+      <svg viewBox="0 0 32 32" className="size-7" fill="none" stroke="currentColor" strokeWidth="2.5">
+        <circle cx="16" cy="16" r="13"/>
+        <text x="16" y="21" textAnchor="middle" fill="currentColor" fontSize="13" fontFamily="serif" fontWeight="bold" stroke="none">50</text>
+      </svg>
+    ),
+  },
+  {
+    year: '2026',
     title: 'A Landmark Achievement',
     desc: 'On 6th November 2022, Prabath Silks achieved its biggest milestone with the inauguration of a magnificent 30,000 sq. ft. showroom. This state-of-the-art retail destination brought together an extensive range of fashion, textiles, home furnishings, and lifestyle products, reflecting nearly five decades of trust and excellence.',
     image: '/images/50yrs.png',
@@ -146,7 +159,7 @@ export default function FiftyYearsJourneyPage() {
 >
   {/* Background Image */}
   <Image
-    src="/images/50new.png"
+    src="/images/about.png"
     alt="Prabhath Silks Heritage"
     fill
     priority
@@ -239,7 +252,7 @@ export default function FiftyYearsJourneyPage() {
         <section className="py-6" style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}>
           <div className="max-w-7xl mx-auto px-4">
             {/* Timeline images */}
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mb-0">
+            <div className="grid grid-cols-2 md:grid-cols-6 gap-3 mb-0">
               {timelineItems.map((item) => (
                 <div key={item.year} className="relative rounded overflow-hidden" style={{ aspectRatio: '4/3' }}>
                   <Image src={item.image} alt={`Prabhath Silks ${item.year} - ${item.title}`} fill className="object-cover" />
@@ -265,7 +278,7 @@ export default function FiftyYearsJourneyPage() {
             </div>
 
             {/* Timeline text */}
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mt-4">
+            <div className="grid grid-cols-2 md:grid-cols-6 gap-4 mt-4">
               {timelineItems.map((item) => (
                 <div key={item.year} className="text-center">
                   <div className="font-heading font-bold text-3xl" style={{ color: 'oklch(0.33 0.11 14)' }}>{item.year}</div>
@@ -300,13 +313,13 @@ export default function FiftyYearsJourneyPage() {
                 </div>
               ))}
             </div>
-            <div className="text-center mt-8">
+            {/* <div className="text-center mt-8">
               <Link 
               href="/gallery"
               className="w-fit px-6 py-2.5 rounded text-sm font-semibold border-2 transition-colors flex items-center gap-2 mx-auto" style={{ borderColor: 'oklch(0.33 0.11 14)', color: 'oklch(0.33 0.11 14)' }}>
                 VIEW MORE MEMORIES <ArrowRight className="size-4" />
               </Link>
-            </div>
+            </div> */}
           </div>
         </section>
 

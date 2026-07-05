@@ -1,8 +1,12 @@
+'use client';
+
+import { useState } from "react";
 import Image from 'next/image'
 import Link from 'next/link'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { ArrowRight } from 'lucide-react'
+import ComingSoonModal from '../comingsoon/page'
 
 const mainCollections = [
   {
@@ -123,6 +127,7 @@ const features = [
 ]
 
 export default function CollectionsPage() {
+  const [openModal, setOpenModal] = useState(false);
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
@@ -204,13 +209,17 @@ export default function CollectionsPage() {
                   <div className="p-3 flex flex-col items-center text-center gap-1">
                     <p className="font-heading font-bold text-xs tracking-wider leading-snug" style={{ color: 'oklch(0.33 0.11 14)' }}>{col.name}</p>
                     <p className="text-xs" style={{ color: 'oklch(0.55 0.04 14)' }}>{col.sub}</p>
-                    <Link
-                      href={col.href}
+                    <button
+                      onClick={() => setOpenModal(true)}
                       className="mt-2 px-3 py-1.5 rounded text-xs font-bold tracking-wide transition-colors flex items-center gap-1"
-                      style={{ backgroundColor: 'oklch(0.33 0.11 14)', color: 'oklch(0.98 0.015 75)' }}
+                      style={{
+                        backgroundColor: 'oklch(0.33 0.11 14)',
+                        color: 'oklch(0.98 0.015 75)',
+                      }}
                     >
-                      EXPLORE NOW <ArrowRight className="size-3" />
-                    </Link>
+                      EXPLORE NOW
+                      <ArrowRight className="size-3" />
+                    </button>
                   </div>
                 </div>
               ))}
@@ -236,18 +245,17 @@ export default function CollectionsPage() {
                       <p className="font-heading font-bold text-l leading-tight" style={{ color: col.accent ?? col.textColor }}>{col.name}</p>
                       <p className="text-m mt-1 leading-relaxed" style={{ color: col.textColor, opacity: 0.85 }}>{col.sub}</p>
                     </div>
-                    <Link href="/contact">
-                      <button
-                        className="mt-4 self-start px-4 py-1.5 rounded text-sm font-bold tracking-wide flex items-center gap-1 transition-opacity hover:opacity-90"
-                        style={{
-                          backgroundColor: 'oklch(0.33 0.11 14)',
-                          color: 'oklch(0.98 0.015 75)',
-                        }}
-                      >
-                        {col.cta}
-                        <ArrowRight className="size-3" />
-                      </button>
-                    </Link>
+                    <button
+  onClick={() => setOpenModal(true)}
+  className="mt-4 self-start px-4 py-1.5 rounded text-sm font-bold tracking-wide flex items-center gap-1"
+  style={{
+    backgroundColor: "oklch(0.33 0.11 14)",
+    color: "oklch(0.98 0.015 75)",
+  }}
+>
+  {col.cta}
+  <ArrowRight className="size-3" />
+</button>
                   </div>
                 </div>
               ))}
@@ -336,6 +344,10 @@ export default function CollectionsPage() {
   </div>
 </section>
       </main>
+      <ComingSoonModal
+  open={openModal}
+  onClose={() => setOpenModal(false)}
+/>
       <Footer />
     </div>
   )
