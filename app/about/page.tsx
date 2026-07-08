@@ -155,7 +155,7 @@ export default function AboutPage() {
     alt="About Us"
     fill
     priority
-    className="object-cover object-[center_22%] opacity-50 md:opacity-100"
+    className="object-cover object-[center_22%] opacity-80 md:opacity-50"
   />
 
   {/* Content Overlay */}
@@ -188,7 +188,7 @@ export default function AboutPage() {
       <p
         className="
           text-xs sm:text-base leading-snug sm:leading-relaxed mb-2 sm:mb-3
-          text-black sm:text-[oklch(0.45_0.05_14)]
+          text-black sm:black]
         "
       >
         For nearly five decades, Prabhath Silks has been more than just a store
@@ -199,7 +199,7 @@ export default function AboutPage() {
       <p
         className="
           text-xs sm:text-base leading-snug sm:leading-relaxed mb-4 sm:mb-6
-          text-yellow sm:text-[oklch(0.45_0.05_14)]
+          text-yellow sm:black]
         "
       >
         Since 1975, we have proudly served generations of families in Moodbidri
@@ -415,120 +415,7 @@ export default function AboutPage() {
 </section>
 
 {/* Our Team */}
-<section
-  className="py-16 md:py-5"
-  style={{ backgroundColor: 'oklch(0.98 0.015 75)' }}
->
-  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-14">
 
-    {/* Heading */}
-    <div className="text-center mb-1">
-      <p
-        className="text-xl tracking-[0.3em] font-semibold uppercase mb-3"
-        style={{ color: 'oklch(0.72 0.12 65)' }}
-      >
-        OUR TEAM
-      </p>
-
-      <h2
-        className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl mb-4"
-        style={{ color: 'oklch(0.33 0.11 14)' }}
-      >
-        Meet The People Behind Prabhath Silks
-      </h2>
-
-      <div
-        className="h-px w-24 mx-auto"
-        style={{ backgroundColor: 'oklch(0.72 0.12 65)' }}
-      />
-    </div>
-
-    {/* Team Grid */}
-    <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-
-      <div className="text-center">
-        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
-          <Image
-            src="/images/head.jpeg"
-            alt="Poornachandra Jain"
-            fill
-            className="object-cover"
-          />
-        </div>
-
-        <h3
-          className="font-heading font-semibold text-lg"
-          style={{ color: 'oklch(0.33 0.11 14)' }}
-        >
-          Poornachandra Jain
-        </h3>
-      </div>
-
-      <div className="text-center">
-        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
-          <Image
-            src="/images/apek.jpeg"
-            alt="Apeksha Jain"
-            fill
-            className="object-cover"
-          />
-        </div>
-
-        <h3
-          className="font-heading font-semibold text-lg"
-          style={{ color: 'oklch(0.33 0.11 14)' }}
-        >
-          Apeksha Jain
-        </h3>
-{/* 
-        <p
-          className="text-sm mt-1"
-          style={{ color: 'oklch(0.55 0.04 14)' }}
-        >
-          Director
-        </p> */}
-      </div>
-
-      <div className="text-center">
-        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
-          <Image
-            src="/images/prathap.jpeg"
-            alt="Prathapchandra Jain"
-            fill
-            className="object-cover"
-          />
-        </div>
-
-        <h3
-          className="font-heading font-semibold text-lg"
-          style={{ color: 'oklch(0.33 0.11 14)' }}
-        >
-          Prathapchandra Jain
-        </h3>
-      </div>
-
-      <div className="text-center">
-        <div className="relative aspect-[3/4] overflow-hidden rounded-lg mb-4">
-          <Image
-            src="/images/aish.jpeg"
-            alt="Aishwarya Jain"
-            fill
-            className="object-cover"
-          />
-        </div>
-
-        <h3
-          className="font-heading font-semibold text-lg"
-          style={{ color: 'oklch(0.33 0.11 14)' }}
-        >
-          Aishwarya Jain
-        </h3>
-      </div>
-
-    </div>
-
-  </div>
-</section>
 
         {/* Vision & Mission */}
        <section className="relative overflow-hidden min-h-[500px] flex items-center bg-white">

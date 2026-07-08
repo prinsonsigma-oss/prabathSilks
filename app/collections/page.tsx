@@ -293,8 +293,8 @@ export default function CollectionsPage() {
       src="/images/assist.png"
       alt="Personal Assistance"
       width={1200}
-      height={300}
-      className="w-full h-[220px] sm:h-[280px] md:h-[550px] object-cover opacity-80 md:opacity-100"
+      height={500}
+      className="w-full h-[10px] sm:h-[280px] md:h-[850px] object-cover opacity-80 md:opacity-100"
     />
 
     {/* Overlay */}

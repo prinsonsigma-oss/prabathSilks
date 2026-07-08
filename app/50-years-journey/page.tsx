@@ -21,7 +21,7 @@ const timelineItems = [
     year: '1985',
     title: 'First Expansion',
     desc: "As customer trust grew, Prabath Silks expanded by opening a new branch and launching the Prabath Pillow & Bed Shop. Operating from a 400 sq. ft. space, this marked the company's first major milestone and broadened its product offerings.",
-    image: '/images/2000.png',
+    image: '/images/1985.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="1.5">
         <circle cx="11" cy="11" r="4"/>
@@ -35,7 +35,7 @@ const timelineItems = [
     year: '1997',
     title: 'Growing with Customers',
     desc: 'Driven by increasing demand and customer loyalty, the family showroom expanded to 1,000 sq. ft., offering a wider collection of fabrics, garments, and household essentials under one roof.',
-    image: '/images/1985.png',
+    image: '/images/2000.png',
     icon: (
       <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5">
         <circle cx="16" cy="11" r="5"/>
@@ -70,8 +70,8 @@ const timelineItems = [
     ),
   },
   {
-    year: '2026',
-    title: 'A Landmark Achievement',
+    year: '2025',
+    title: '50 years Achievement',
     desc: 'On 6th November 2022, Prabath Silks achieved its biggest milestone with the inauguration of a magnificent 30,000 sq. ft. showroom. This state-of-the-art retail destination brought together an extensive range of fashion, textiles, home furnishings, and lifestyle products, reflecting nearly five decades of trust and excellence.',
     image: '/images/50yrs.png',
     isLast: true,
@@ -159,11 +159,11 @@ export default function FiftyYearsJourneyPage() {
 >
   {/* Background Image */}
   <Image
-    src="/images/about.png"
+    src="/images/c1.png"
     alt="Prabhath Silks Heritage"
     fill
     priority
-    className="object-cover object-center opacity-100"
+    className="object-cover object-center opacity-70"
   />
 
   {/* Dark overlay gradient */}
@@ -217,8 +217,8 @@ export default function FiftyYearsJourneyPage() {
       />
 
       <p
-        className="text-sm tracking-widest uppercase"
-        style={{ color: 'black' }}
+        className="text-sm tracking-widest uppercase font-bold"
+        style={{ color: 'oklch(0.72 0.12 65)' }}
       >
         OF TRUST, TRADITION & TIMELESS ELEGANCE
       </p>

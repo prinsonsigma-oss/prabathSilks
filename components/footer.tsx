@@ -112,7 +112,7 @@ export function Footer() {
               <li className="flex items-start gap-2">
                 <MapPin className="size-3.5 text-[oklch(0.72_0.12_65)] mt-0.5 shrink-0" />
                 <span className="text-xs text-[oklch(0.75_0.03_75)] leading-relaxed">
-                  Prabhath Silks<br />Behind new Municipal Market Building,Nagarkaate Road,Moodbidri,<br />Karnataka – 574227
+                  Prabhath Silks<br />Behind new Municipal Market Building,Nagarkaate Road,Moodubidire,<br />Karnataka – 574227
                 </span>
               </li>
               <li className="flex items-center gap-2">
@@ -130,12 +130,12 @@ export function Footer() {
               <li className="flex items-center gap-2">
                 <Mail className="size-3.5 text-[oklch(0.72_0.12_65)] shrink-0" />
                 <a href="mailto:prabhathsilks@gmail.com" className="text-xs text-[oklch(0.75_0.03_75)] hover:text-[oklch(0.72_0.12_65)] transition-colors">
-                  prabhathsilks@gmail.com
+                  prabhath396@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2">
                 <Clock className="size-3.5 text-[oklch(0.72_0.12_65)] shrink-0" />
-                <span className="text-xs text-[oklch(0.75_0.03_75)]">9:00 AM – 9:00 PM</span>
+                <span className="text-xs text-[oklch(0.75_0.03_75)]">9:00 AM – 8:30 PM</span>
               </li>
             </ul>
           </div>

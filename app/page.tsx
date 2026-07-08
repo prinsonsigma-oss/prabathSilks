@@ -420,10 +420,11 @@ export default function HomePage() {
     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
       {[
         "/images/b1.png",
-        "/images/b3.png",
-        "/images/b4.png",
-        "/images/b5.png",
-        "/images/b6.png",
+        "/images/b2.jpeg",
+        "/images/b3.jpeg",
+        "/images/b4.jpeg",
+        "/images/b5.jpeg",
+        "/images/b6.jpeg",
         "/images/b7.png",
         "/images/b8.png",
         "/images/b9.png",

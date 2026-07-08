@@ -24,19 +24,19 @@ const contactCards = [
   {
     icon: <Mail className="size-6" />,
     label: 'EMAIL US',
-    lines: ['prabhathsilks@gmail.com', 'We reply within 24 hours'],
-    href: 'mailto:prabhathsilks@gmail.com',
+    lines: ['prabhath396@gmail.com', 'We reply within 24 hours'],
+    href: 'mailto:prabhath396@gmail.com',
   },
   {
     icon: <Clock className="size-6" />,
     label: 'STORE TIMINGS',
-    lines: ['9:00 AM – 9:00 PM'],
+    lines: ['9:00 AM – 8:30 PM'],
     href: null,
   },
   {
     icon: <MapPin className="size-6" />,
     label: 'VISIT US',
-    lines: ['Behind new Municipal Market Building,Nagarkaate Road,Moodbidri,', 'Karnataka – 574227'],
+    lines: ['Behind new Municipal Market Building,Nagarkaate Road,Moodubidire,', 'Karnataka – 574227'],
     href: 'https://maps.google.com/?q=Prabhath+Silks+Moodbidri',
   },
 ]
@@ -80,11 +80,11 @@ export default function ContactPage() {
 >
   {/* Background Image */}
   <Image
-    src="/images/about.png"
+    src="/images/c1.png"
     alt="Prabhath Silks Showroom"
     fill
     priority
-    className="object-cover object-[center_22%] opacity-70 md:opacity-100"
+    className="object-cover object-[center_22%] opacity-70 md:opacity-70"
   />
 
   {/* Content Overlay */}
@@ -106,14 +106,14 @@ export default function ContactPage() {
       </h1>
 
       <p
-        className="text-l leading-relaxed mb-3 text-black sm:text-[oklch(0.45_0.05_14)]"
+        className="text-l leading-relaxed mb-3 text-black font-bold sm:black ]"
       >
         Have a question or need assistance? Our team is always happy to help you
         find the perfect outfit.
       </p>
 
       <p
-        className="text-l leading-relaxed mb-6 text-black sm:text-[oklch(0.45_0.05_14)]"
+        className="text-l leading-relaxed mb-6 text-black font-bold sm:black ]"
       >
         Visit our showroom or reach out to us directly for personalized support
         and styling guidance.
@@ -310,7 +310,7 @@ export default function ContactPage() {
             <div className="mt-4 flex items-center justify-between flex-wrap gap-3">
               <div>
                 <p className="font-heading font-bold text-sm" style={{ color: 'oklch(0.33 0.11 14)' }}>Prabhath Silks</p>
-                <p className="text-xs mt-0.5" style={{ color: 'oklch(0.55 0.04 14)' }}>Opp. Bus Stand, Moodbidri, Karnataka 574227</p>
+                <p className="text-xs mt-0.5" style={{ color: 'oklch(0.55 0.04 14)' }}>Opp. Bus Stand, Moodubidire, Karnataka 574227</p>
               </div>
               <a
                 href="https://share.google/ljBjEhltzZkkRIO1I"
